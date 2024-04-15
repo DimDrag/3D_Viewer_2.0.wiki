@@ -31,6 +31,6 @@
 
 ![color_settings](https://github.com/DimDrag/3D_Viewer_2.0/assets/28668291/1bd9337b-05a3-4680-9009-a7ec3e63cba8)
 
-Вы можете делать скриншоты (File - Take a screenshot), а также создавать 5-секундные GIF-файлы, записывающие все, что происходит в на сцене с моделью ("File" → "Make a GIF").
+Вы можете делать скриншоты ("File" - "Take a screenshot"), а также создавать 5-секундные GIF-файлы, записывающие все, что происходит в на сцене с моделью ("File" → "Make a GIF").
 
 ![screenshots_and_gifs](https://github.com/DimDrag/3D_Viewer_2.0/assets/28668291/2b9e837b-c0ef-4f19-9e30-f7280ae0165f)
